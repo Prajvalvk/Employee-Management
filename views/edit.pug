@@ -1,0 +1,24 @@
+extends layout
+
+block content
+  h2 Edit Employee
+  form(action=`/update/${employ._id}`, method="POST")
+    label Eid:
+    input(type="text", name="Eid", value=employ.Eid, required)
+    br
+    label Ename :
+    input(type="text", name="Ename", value=employ.Ename, required)
+    br
+    label E_email :
+    input(type="text", name="E_email", value=employ.E_email, required)
+    br
+    label E_phone :
+    input(type="text", name="E_phone", value=employ.E_phone, required)
+    br
+    label E_gender :
+    input(type="text", name="E_gender", value=employ.E_gender, required)
+    br
+    label E_address :
+    input(type="text", name="E_address", value=employ.E_address, required)
+    br
+    button(type="submit") Update

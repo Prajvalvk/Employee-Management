@@ -1,0 +1,26 @@
+extends layout
+
+block content
+  table
+    thead
+      tr
+        th Eid
+        th Ename
+        th E_email 
+        th E_phone
+        th E_gender
+        th E_address
+
+        th Actions
+    tbody
+      each employ  in Employe
+        tr
+          td= employ.Eid 
+          td= employ.Ename 
+          td= employ.E_email
+          td= employ.E_phone || ''
+          td= employ.E_gender
+          td= employ.E_address
+          td
+            a(href=`/edit/${employ._id}`) Edit |
+            a(href=`/delete/${employ._id}` onclick="return confirm('Are you sure?')") Delete
